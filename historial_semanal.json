@@ -1,10 +1,5 @@
 [
   {
-    "fecha": "2026-09-09",
-    "total": 116,
-    "vencidos": 58
-  },
-  {
     "fecha": "2026-09-10",
     "total": 114,
     "vencidos": 55
@@ -448,5 +443,10 @@
     "fecha": "2026-12-12",
     "total": 103,
     "vencidos": 59
+  },
+  {
+    "fecha": "2026-12-13",
+    "total": 100,
+    "vencidos": 61
   }
 ]
